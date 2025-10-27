@@ -1,7 +1,7 @@
 function cypressTestProjesi() {
   const checklist = {
     //Enter the github repo address: Örn: https://github.com/Workintech/hello-world
-    project_url: 'https://github.com/YOUR-USERNAME/login-form-cypress-project',
+    project_url: 'https://github.com/muratcaner1/cypressTestProjesi',
   };
 
   return checklist;
